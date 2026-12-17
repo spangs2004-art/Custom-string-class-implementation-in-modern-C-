@@ -1,0 +1,34 @@
+Enter string 1: hello
+Enter string 2: world
+
+--- STRING CLASS OPERATORS ---
+s1 = hello
+s2 = world
+Assignment: hello
+s1[1] = e
+Addition: helloworld
+s1 > s2  : 0
+s1 < s2  : 1
+s1 >= s2 : 0
+s1 <= s2 : 1
+s1 == s2 : 0
+s1 != s2 : 1
+
+--- STRING FUNCTIONS ---
+Enter first string: vector
+Enter second string: india
+strcpy: vector
+strncpy: vec
+strcmp: 1
+strncmp: 1
+strcat: vectorindia
+strncat: vectorin
+strrev: rotcev
+strupr: VECTOR
+strlwr: vector
+Enter character to search: r
+strchr: r
+strrchr: r
+Enter substring to search: ia
+strstr: Not present
+strlen: 6
